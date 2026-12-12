@@ -15,3 +15,5 @@ Vous devrez mettre en place un environnement collaboratif permettant de :
 4. Identifier et évaluer le meilleur modèle obtenu.
 L’objectif du TP est de reproduire un workflow de développement collaboratif proche de celui utilisé
 dans une équipe Data Science.
+
+> Étape importante: télécharger le dataset sur https://www.kaggle.com/code/amrbakr95/telco-customer-churn-logistic-regression/input?select=WA_Fn-UseC_-Telco-Customer-Churn.csv
