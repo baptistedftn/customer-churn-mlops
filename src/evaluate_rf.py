@@ -71,7 +71,11 @@ with mlflow.start_run(run_name="final_RandomForest_Test"):
     mlflow.log_params(best_params)
     mlflow.log_metrics(test_metrics)
 
-    model_info = mlflow.sklearn.log_model(final_model, name="final_rf_model")
+    model_info = mlflow.sklearn.log_model(
+        final_model,
+        name="final_rf_model",
+        skops_trusted_types=["sklearn.tree._tree.Tree"],
+    )
 
     # Artéfacts finaux sur Test
     cm_path = "artifacts/cm_rf_final_test.png"
