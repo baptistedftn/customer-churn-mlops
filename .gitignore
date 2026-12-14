@@ -4,3 +4,4 @@ mlartifacts/
 mlflow.db
 artifacts/
 data/
+__pycache__/
